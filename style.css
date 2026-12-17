@@ -1,0 +1,28 @@
+:root{--paper:#f3efe6;--ink:#1c1b19;--muted:#77726b;--rule:rgba(28,27,25,.16);--accent:#8b2b1f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"New York","Iowan Old Style","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:40px 24px 56px}
+.caps{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.top{display:flex;justify-content:space-between;align-items:baseline}
+.top .no{color:var(--accent);letter-spacing:.08em;font-size:13px}
+h1{font-weight:400;font-size:44px;line-height:1.08;margin:34px 0 10px}
+.sub{font-style:italic;color:var(--muted);margin:0 0 12px}
+.rule{border-top:1.6px solid var(--ink);border-bottom:.5px solid var(--ink);height:4px;margin:6px 0 30px}
+.hero{display:flex;gap:20px;align-items:center;margin-bottom:22px}
+.hero img{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.lead{font-size:19px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.badges span{border:.8px solid var(--ink);padding:4px 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.jump a,a{color:var(--accent)}
+h2{font-weight:400;font-size:28px;margin:48px 0 6px;font-style:italic}
+h2+hr,hr{border:0;border-top:.6px solid var(--rule);margin:0 0 18px}
+h3{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:26px 0 4px}
+ol.steps{padding-left:0;counter-reset:s;list-style:none}
+ol.steps li{counter-increment:s;padding:12px 0 12px 64px;position:relative;border-bottom:.6px solid var(--rule)}
+ol.steps li:before{content:"No. 000" counter(s);position:absolute;left:0;top:15px;font-size:11px;color:var(--accent);letter-spacing:.06em}
+.faq p{margin:0 0 18px}
+.updated{color:var(--muted);font-style:italic;font-size:14px}
+.ja{margin-top:56px;padding-top:8px;border-top:1.6px solid var(--ink)}
+footer{margin-top:56px;color:var(--muted);font-size:13px;font-style:italic;border-top:.6px solid var(--rule);padding-top:16px}
+.more{text-align:center;font-size:14px;margin:0 0 40px}
+@media(max-width:480px){h1{font-size:36px}.hero img{width:76px;height:76px;border-radius:18px}}
